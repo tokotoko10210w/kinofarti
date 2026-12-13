@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101323">
+  <title>საახალწლო კინო ფართი | რეგისტრაცია</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="page">
+    <nav class="topbar">
+      <div class="brand"><span class="brand-icon">✦</span><span>მოსწავლეთა პარლამენტი</span></div>
+      <span class="nav-tag">HOLIDAY EVENT · 2026</span>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✧</span> წლის ყველაზე კინემატოგრაფიული საღამო</div>
+      <h1>საახალწლო<br><em>კინო ფართი</em></h1>
+      <p class="hero-copy">ერთი საღამო, საყვარელი პერსონაჟები, მუსიკა და დაუვიწყარი მომენტები. შემოგვიერთდი!</p>
+      <div class="event-meta">
+        <div class="meta-item"><span class="meta-icon">▦</span><div><small>თარიღი</small><strong>27 დეკემბერი, 2026</strong></div></div>
+        <div class="meta-item"><span class="meta-icon">⌖</span><div><small>ადგილი</small><strong>B ბლოკის საკონფერენციო დარბაზი</strong></div></div>
+        <div class="meta-item"><span class="meta-icon">₾</span><div><small>ბილეთი</small><strong>60 ლარი</strong></div></div>
+      </div>
+      <div class="hero-note">✦ მოირგე შენი საყვარელი კინოპერსონაჟის სტილი ან აირჩიე სადღესასწაულო სამოსი.</div>
+    </section>
+
+    <section class="details-grid">
+      <article class="info-card">
+        <div class="card-kicker">WHAT'S INCLUDED</div>
+        <h2>რას გიმზადებთ?</h2>
+        <div class="activity-list">
+          <div><span>♫</span> ბენდი და DJ</div>
+          <div><span>✧</span> ფურშეტი</div>
+          <div><span>◎</span> ჩელენჯების ბორბალი და სახალისო აქტივობები</div>
+          <div><span>▣</span> ფოტოკაბინა</div>
+        </div>
+      </article>
+      <article class="info-card contest-card">
+        <div class="card-kicker">LET THE SHOW BEGIN</div>
+        <h2>კონკურსები და ნომინაციები</h2>
+        <p>საუკეთესო კინოპერსონაჟის კოსტიუმი · სახალისო კინო-სკეჩი · საუკეთესო მოცეკვავე დუეტი · „გამოიცანი ფილმი 5 წამში“</p>
+      </article>
+    </section>
+
+    <section class="form-section" id="registration">
+      <div class="form-heading">
+        <div class="card-kicker">YOUR INVITATION STARTS HERE</div>
+        <h2>დააფიქსირე მონაწილეობა</h2>
+        <p>შეავსე სარეგისტრაციო ფორმა. ვარსკვლავით (*) მონიშნული ველები სავალდებულოა.</p>
+      </div>
+
+      <form id="registrationForm">
+        <div class="form-grid">
+          <label>სახელი <b>*</b><input name="first_name" autocomplete="given-name" required placeholder="შენი სახელი"></label>
+          <label>გვარი <b>*</b><input name="last_name" autocomplete="family-name" required placeholder="შენი გვარი"></label>
+          <label>კლასი <b>*</b><input name="class_name" required placeholder="მაგ. 10ა"></label>
+          <label>საკონტაქტო ნომერი <b>*</b><input name="phone" type="tel" autocomplete="tel" required placeholder="+995 5XX XX XX XX"></label>
+        </div>
+
+        <fieldset>
+          <legend>გეგმავ თუ არა ფართიზე დასწრებას? <b>*</b></legend>
+          <label class="choice"><input type="radio" name="attendance" value="კი, აუცილებლად" required><span class="custom-radio"></span><span>კი, აუცილებლად</span></label>
+          <label class="choice"><input type="radio" name="attendance" value="ჯერ ვფიქრობ"><span class="custom-radio"></span><span>ჯერ ვფიქრობ</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>როგორ სამოსს აირჩევ ფართისთვის? <b>*</b></legend>
+          <label class="choice"><input type="radio" name="outfit" value="მოვირგებ კინოპერსონაჟის სტილს (ვმონაწილეობ კოსტიუმების კონკურსში)" required><span class="custom-radio"></span><span>მოვირგებ კინოპერსონაჟის სტილს <small>(ვმონაწილეობ კოსტიუმების კონკურსში)</small></span></label>
+          <label class="choice"><input type="radio" name="outfit" value="ავირჩევ კლასიკურ საახალწლო სამოსს (წითელ, თეთრ, მწვანე, ოქროსფერ ან ვერცხლისფერ ფერებში)"><span class="custom-radio"></span><span>ავირჩევ კლასიკურ საახალწლო სამოსს <small>(წითელ, თეთრ, მწვანე, ოქროსფერ ან ვერცხლისფერ ფერებში)</small></span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>რომელ კონკურსებში გსურს მონაწილეობის მიღება? <b>*</b></legend>
+          <p class="field-hint">შეგიძლია მონიშნო რამდენიმე პასუხი.</p>
+          <label class="choice"><input type="checkbox" name="competitions" value="საუკეთესო კინოპერსონაჟის კოსტიუმი (ინდივიდუალური)"><span class="custom-check"></span><span>საუკეთესო კინოპერსონაჟის კოსტიუმი (ინდივიდუალური)</span></label>
+          <label class="choice"><input type="checkbox" name="competitions" value="კლასებს შორის კონკურსი — სახალისო კინო-სკეჩი"><span class="custom-check"></span><span>კლასებს შორის კონკურსი — სახალისო კინო-სკეჩი</span></label>
+          <label class="choice"><input type="checkbox" name="competitions" value="წყვილებს შორის კონკურსი — საუკეთესო მოცეკვავე დუეტი"><span class="custom-check"></span><span>წყვილებს შორის კონკურსი — საუკეთესო მოცეკვავე დუეტი</span></label>
+          <label class="choice"><input type="checkbox" name="competitions" value="გამოიცანი ფილმი 5 წამში (საუნდტრეკებისა და ფრაზების ბლიც-ბრძოლა)"><span class="custom-check"></span><span>„გამოიცანი ფილმი 5 წამში“ <small>(საუნდტრეკებისა და ფრაზების ბლიც-ბრძოლა)</small></span></label>
+          <label class="choice"><input type="checkbox" name="competitions" value="ჯერ არ გადამიწყვეტია / მხოლოდ გულშემატკივარი ვიქნები"><span class="custom-check"></span><span>ჯერ არ გადამიწყვეტია / მხოლოდ გულშემატკივარი ვიქნები</span></label>
+          <p class="error-text" id="competitionError" aria-live="polite"></p>
+        </fieldset>
+
+        <label class="full-label">რა მოლოდინები გაქვს და ამის გარდა რას ისურვებდი საახალწლო ფართიზე? <b>*</b>
+          <textarea name="expectations" rows="4" required placeholder="მოგვწერე შენი იდეები..."></textarea>
+        </label>
+
+        <div class="submit-row">
+          <p class="privacy-note">🔒 შენი პასუხები გამოყენებული იქნება ღონისძიების ორგანიზებისთვის.</p>
+          <button type="submit" id="submitButton"><span>რეგისტრაციის გაგზავნა</span><span class="button-arrow">↗</span></button>
+        </div>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <footer><span>✦ მოსწავლეთა პარლამენტი</span><span>შევხვდებით კინო ფართიზე! 🎄</span></footer>
+  </main>
+</body>
+</html>
